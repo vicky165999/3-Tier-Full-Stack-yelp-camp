@@ -22,7 +22,7 @@ spec:
 
       containers:
         - name: yelp-camp-container
-          image: shaikmustafa/testcamp:latest
+          image: vicky1625/events:app
           ports:
             - containerPort: 3000
 
