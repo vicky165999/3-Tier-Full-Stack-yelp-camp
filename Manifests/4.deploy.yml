@@ -12,14 +12,6 @@ spec:
       labels:
         app: yelp-camp
     spec:
-      affinity:
-        podAntiAffinity:
-          requiredDuringSchedulingIgnoredDuringExecution:
-            - labelSelector:
-                matchLabels:
-                  app: yelp-camp
-              topologyKey: kubernetes.io/hostname
-
       containers:
         - name: yelp-camp-container
           image: vicky1625/events:app
